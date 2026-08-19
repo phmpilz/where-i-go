@@ -1,22 +1,45 @@
 {
   "expo": {
-    "name": "Vere",
-    "slug": "Vere",
+    "name": "Where i go?",
+    "slug": "where-i-go",
+    "scheme": "whereigo",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#0A1633",
+    "description": "Navegação inteligente para eventos, shoppings e grandes espaços.",
+    "primaryColor": "#5CE1A5",
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "O Where i go? usa sua localização enquanto o app está aberto para identificar o local e iniciar sua rota interna."
+        }
+      ],
+      "expo-font"
+    ],
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.phmpilz.whereigo",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "O Where i go? usa sua localização enquanto o app está aberto para identificar o local e iniciar sua rota interna."
+      }
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#0A1633",
         "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": true,
+      "package": "com.phmpilz.whereigo",
+      "versionCode": 1,
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
